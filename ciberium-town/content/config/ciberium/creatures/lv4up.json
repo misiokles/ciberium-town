@@ -55,8 +55,9 @@
 				"type" : "FLYING"
 			},
 			"fearless" : {
-				"type" : "FEARLESS"
-			},
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0},
 			"enchanted" : {
 				"type" : "COMBAT_EVENT_TRIGGER",
 				"subtype" : "enchanted",
