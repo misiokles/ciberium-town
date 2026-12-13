@@ -60,7 +60,7 @@
 				"val" : 0
 			},
 			"enchanted" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"val" : 2,
 				"addInfo" : {
