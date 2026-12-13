@@ -9,7 +9,10 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
-		"1.25" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events."],
+		"1.25" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Migrated deprecated combat triggers to Battle Events."
+		],
 		"1.24" : [
 			"VCMI 1.8 JSON migration: Migrated Fearless to FEARFUL with AT_MOST 0."
 		],
